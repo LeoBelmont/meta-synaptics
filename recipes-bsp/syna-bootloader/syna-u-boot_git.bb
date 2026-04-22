@@ -37,6 +37,7 @@ SRC_URI = " \
     ${SYNA_SRC_EXTERNAL} \
     ${SYNA_SRC_TEE} \
     file://generate_boot_manifest.py \
+    file://0001-Add-UUU-support-to-suboot.patch \
 "
 
 SRCREV_uboot = "${SYNA_SRCREV_UBOOT}"
